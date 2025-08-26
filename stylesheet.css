@@ -1,0 +1,236 @@
+/* Google fonts  */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: hidden;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* herosection pic  */
+#hero-section {
+    background-image: url('./assets/heropic.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    width: 100%;
+}
+
+.heroContent {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.heroTitle {
+    font-family: "Dancing Script";
+    font-size: 5rem;
+    color: #fff;
+    position: relative;
+    right: 2px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.heroDescription {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+.imgpic {
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+.heroimg {
+    border-radius: 25px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.heroimg:hover {
+    object-fit: cover;
+    transform: scale(1.05);
+}
+
+/* header <li> animations  */
+.text-hover-effect-1 {
+    position: relative;
+}
+
+.text-hover-effect-1::after {
+    content: '';
+    position: absolute;
+    width: 75%;
+    height: 3px;
+    bottom: 5px;
+    left: 0;
+    background: linear-gradient(90deg, #245575, #1c9ff7);
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.4s cubic-bezier(0.86, 0, 0.07, 1);
+    border-radius: 3px;
+}
+
+.text-hover-effect-1:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* destination  */
+.destinationCards {
+    height: 350px;
+    border-radius: 50px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.imgSize {
+    border-radius: 50px;
+    height: 350px;
+    object-fit: cover;
+    transition: all 0.3s linear;
+}
+
+.imgSize:hover {
+    transform: scale(1.1);
+}
+
+/* testimonial  */
+.testimonialpic {
+    width: 100vw;
+    height: 50vh;
+}
+
+.testimonialpic:hover {
+    transform: scale(1.1);
+    transition: all 0.3s linear;
+}
+
+.testpic {
+    overflow: hidden;
+}
+
+
+.testimonialcardpic {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+/* gallery  */
+.heading1 {
+    font-size: 1.7rem;
+    font-family: "Dancing Script";
+}
+
+.heading2 {
+    font-size: 2rem;
+}
+
+.galleryimg {
+    height: 400px;
+    width: 100%;
+}
+
+/* contact  */
+.contactheight {
+    height: 500px;
+}
+
+.contactpic {
+    height: 550px;
+    width: 100%;
+}
+
+/* footer  */
+#footer {
+    width: 100vw;
+    background-color: black;
+}
+
+
+/*xs: 0 to 576px  */
+@media screen and (max-width:767px) {
+    .heroTitle {
+        font-size: 2.4rem;
+    }
+
+    .heroDescription {
+        font-size: 0.9rem;
+        margin: 20px;
+        width: 100%;
+    }
+
+    .contactheight {
+        height: 300px;
+    }
+
+    .contactpic {
+        height: 350px;
+    }
+}
+
+/*md: 768px to 991px */
+@media screen and (min-width:768px) and (max-width:991px) {
+    .heroTitle {
+        font-size: 2.4rem;
+    }
+
+    .heroDescription {
+        font-size: 0.9rem;
+        margin: 20px;
+        width: 100%;
+    }
+
+    .contactheight {
+        height: 400px;
+    }
+
+    .contactpic {
+        height: 400px;
+    }
+}
+
+/*lg: 992px to 1200px */
+@media screen and (min-width:992px) and (max-width:1200px) {
+    .heroimg {
+        width: 400px;
+    }
+
+    .heroTitle {
+        font-size: 2.4rem;
+    }
+
+    .heroDescription {
+        font-size: 0.9rem;
+        margin: 20px;
+        width: 100%;
+    }
+
+    .contactheight {
+        height: 400px;
+    }
+
+    .contactpic {
+        height: 400px;
+    }
+}
